@@ -1,0 +1,8 @@
+{
+  "dependencies":["./"],
+  "graphs":{
+     "agent_test": "./agent_test.py:deep_agent"
+   },
+  "env": "./.env"
+}
+
